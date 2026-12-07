@@ -1,0 +1,20 @@
+changelog:
+  exclude:
+    labels:
+      - ignore-for-release
+  categories:
+    - title: Features
+      labels:
+        - enhancement
+    - title: Bug Fixes
+      labels:
+        - bug
+    - title: Security & Governance
+      labels:
+        - security
+    - title: UI & Design System
+      labels:
+        - ui/ux
+    - title: Other Changes
+      labels:
+        - "*"
