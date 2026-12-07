@@ -5,7 +5,7 @@
 Project Lyceum is an open-source sanctuary and permanent archive for Sri Lankan university student builders (UCSC, UoM, UoP, SLIIT, IIT, NSBM, KDU, USJ, UoK, UoR, RUSL, SUSL, and beyond) and independent makers to ship projects and recruit collaborators.
 
 ### Ecosystem
-- **Live Archive:** [projectlyceum.pages.dev](https://projectlyceum.pages.dev)
+- **Live Archive:** [projectlyceum.vercel.app](https://projectlyceum.vercel.app)
 - **Core Platform (AGPL-3.0):** [`projectlyceum/projectlyceum`](https://github.com/projectlyceum/projectlyceum)
 - **Discord Courtyard:** [discord.gg/BEGcVVduXz](https://discord.gg/BEGcVVduXz)
 
